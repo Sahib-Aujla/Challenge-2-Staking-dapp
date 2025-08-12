@@ -101,7 +101,7 @@ export const StakeContractInteraction = ({ address }: { address?: string }) => {
                 try {
                   await writeContractAsync({ functionName: "execute" });
                 } catch (err) {
-                  console.error("Error calling execute function", err);
+                  console.log("Error calling execute function", err);
                 }
               }}
             >
@@ -113,7 +113,7 @@ export const StakeContractInteraction = ({ address }: { address?: string }) => {
                 try {
                   await writeContractAsync({ functionName: "withdraw" });
                 } catch (err) {
-                  console.error("Error calling withdraw function", err);
+                  console.log("Error calling withdraw function", err);
                 }
               }}
             >
@@ -126,7 +126,7 @@ export const StakeContractInteraction = ({ address }: { address?: string }) => {
               try {
                 await writeContractAsync({ functionName: "stake", value: parseEther("0.5") });
               } catch (err) {
-                console.error("Error calling stake function", err);
+                console.log("Error calling stake function", err);
               }
             }}
           >
